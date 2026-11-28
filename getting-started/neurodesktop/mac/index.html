@@ -134,7 +134,7 @@
 </button>
 		<script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script>
 		<sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-ruo7iavb="true">
-			<div class="sidebar-content sl-flex" data-astro-cid-ruo7iavb><sl-sidebar-state-persist data-hash="0gc4dj3" data-astro-cid-dgkxr2q3="true">
+			<div class="sidebar-content sl-flex" data-astro-cid-ruo7iavb><sl-sidebar-state-persist data-hash="1nxlvi9" data-astro-cid-dgkxr2q3="true">
 	<script aria-hidden="true">
 		(() => {
 			try {
@@ -249,7 +249,7 @@
 			</a>
 	</li><li data-astro-cid-av576swa>
 		<a href="/getting-started/app/neurodeskapp/" data-astro-cid-av576swa>
-				<span data-astro-cid-av576swa>Neurodesk App</span>
+				<span data-astro-cid-av576swa>Sciget App</span>
 				
 			</a>
 	</li><li data-astro-cid-av576swa>
@@ -367,7 +367,7 @@
 			</a>
 	</li><li data-astro-cid-av576swa>
 		<a href="/getting-started/app/neurodeskapp/" data-astro-cid-av576swa>
-				<span data-astro-cid-av576swa>Neurodesk App</span>
+				<span data-astro-cid-av576swa>Sciget App</span>
 				
 			</a>
 	</li><li data-astro-cid-av576swa>
@@ -804,7 +804,7 @@
 			<li role="presentation" class="tab" data-astro-cid-2jberj47>
 				<a role="tab" href="#tab-panel-0-0" id="tab-0-0" aria-selected="true" tabindex="0" data-astro-cid-2jberj47>
 					
-					Neurodesk App (recommended)
+					Sciget App (recommended)
 				</a>
 			</li><li role="presentation" class="tab" data-astro-cid-2jberj47>
 				<a role="tab" href="#tab-panel-0-1" id="tab-0-1" aria-selected="false" tabindex="-1" data-astro-cid-2jberj47>
@@ -814,7 +814,7 @@
 			</li>
 		</ul>
 	</div>
-	<div id="tab-panel-0-0" aria-labelledby="tab-0-0" role="tabpanel"><p>See the <a href="/getting-started/app/neurodeskapp/">Neurodesk App instructions</a> for installing and using the app.</p></div><div id="tab-panel-0-1" aria-labelledby="tab-0-1" role="tabpanel" hidden><p>Create a local folder where the downloaded applications will be stored, e.g. <code dir="auto">~/neurodesktop-storage</code>.</p><ol role="list" class="sl-steps">
+	<div id="tab-panel-0-0" aria-labelledby="tab-0-0" role="tabpanel"><p>See the <a href="/getting-started/app/neurodeskapp/">Sciget App instructions</a> for installing and using the app.</p></div><div id="tab-panel-0-1" aria-labelledby="tab-0-1" role="tabpanel" hidden><p>Create a local folder where the downloaded applications will be stored, e.g. <code dir="auto">~/neurodesktop-storage</code>.</p><ol role="list" class="sl-steps">
 <li>
 <p>Open a terminal, and type the following command to automatically download the Neurodesktop container and run it.</p>
 <div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.w36nc.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame is-terminal not-content"><figcaption class="header"><span class="title"></span><span class="sr-only">Terminal window</span></figcaption><pre data-language="shell"><code><div class="ec-line"><div class="code"><span style="--0:#82AAFF;--1:#3B61B0">docker</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">volume</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">create</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">neurodesk-home</span><span style="--0:#D6DEEB;--1:#403F53"> &#x26;&#x26;</span></div></div><div class="ec-line"><div class="code"><span style="--0:#82AAFF;--1:#3B61B0">docker</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">run</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#F78C6C;--1:#AA0982">\</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">--shm-size=1gb </span><span style="--0:#82AAFF;--1:#3B61B0">-it</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">--privileged</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">--user=root</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">--name</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">neurodesktop</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#F78C6C;--1:#AA0982">\</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">-v </span><span style="--0:#ECC48D;--1:#3B61B0">~/neurodesktop-storage:/neurodesktop-storage</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#F78C6C;--1:#AA0982">\</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">--mount </span><span style="--0:#ECC48D;--1:#3B61B0">source=neurodesk-home,target=/home/jovyan</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#F78C6C;--1:#AA0982">\</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">--add-host=host.docker.internal:host-gateway </span><span style="--0:#F78C6C;--1:#AA0982">\</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">-e </span><span style="--0:#ECC48D;--1:#3B61B0">OLLAMA_HOST=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">http://host.docker.internal:11434</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#F78C6C;--1:#AA0982">\</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">-e </span><span style="--0:#ECC48D;--1:#3B61B0">NB_UID=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">$(</span><span style="--0:#82AAFF;--1:#3B61B0">id</span><span style="--0:#ECC48D;--1:#984E4D"> </span><span style="--0:#82AAFF;--1:#3B61B0">-u</span><span style="--0:#ECC48D;--1:#984E4D">)</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">-e</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">NB_GID=</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#ECC48D;--1:#984E4D">$(</span><span style="--0:#82AAFF;--1:#3B61B0">id</span><span style="--0:#ECC48D;--1:#984E4D"> </span><span style="--0:#82AAFF;--1:#3B61B0">-g</span><span style="--0:#ECC48D;--1:#984E4D">)</span><span style="--0:#D9F5DD;--1:#111111">"</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#F78C6C;--1:#AA0982">\</span></div></div><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">-p </span><span style="--0:#ECC48D;--1:#3B61B0">8888:8888</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#82AAFF;--1:#3B61B0">-e</span><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">NEURODESKTOP_VERSION=</span><mark><span style="--0:#ECC48D;--1:#325295">2026-11-20</span></mark><span style="--0:#D6DEEB;--1:#403F53"> </span><span style="--0:#ECC48D;--1:#3B61B0">vnmd/neurodesktop:</span><mark><span style="--0:#ECC48D;--1:#325295">2026-11-20</span></mark></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="docker volume create neurodesk-home &#x26;&#x26;docker run \--shm-size=1gb -it --privileged --user=root --name neurodesktop \-v ~/neurodesktop-storage:/neurodesktop-storage \--mount source=neurodesk-home,target=/home/jovyan \--add-host=host.docker.internal:host-gateway \-e OLLAMA_HOST=&#x22;http://host.docker.internal:11434&#x22; \-e NB_UID=&#x22;$(id -u)&#x22; -e NB_GID=&#x22;$(id -g)&#x22; \-p 8888:8888 -e NEURODESKTOP_VERSION=2026-11-20 vnmd/neurodesktop:2026-11-20"><div></div></button></div></figure></div>

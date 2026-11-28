@@ -134,7 +134,7 @@
 </button>
 		<script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script>
 		<sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-ruo7iavb="true">
-			<div class="sidebar-content sl-flex" data-astro-cid-ruo7iavb><sl-sidebar-state-persist data-hash="0gc4dj3" data-astro-cid-dgkxr2q3="true">
+			<div class="sidebar-content sl-flex" data-astro-cid-ruo7iavb><sl-sidebar-state-persist data-hash="1nxlvi9" data-astro-cid-dgkxr2q3="true">
 	<script aria-hidden="true">
 		(() => {
 			try {
@@ -249,7 +249,7 @@
 			</a>
 	</li><li data-astro-cid-av576swa>
 		<a href="/getting-started/app/neurodeskapp/" data-astro-cid-av576swa>
-				<span data-astro-cid-av576swa>Neurodesk App</span>
+				<span data-astro-cid-av576swa>Sciget App</span>
 				
 			</a>
 	</li><li data-astro-cid-av576swa>
@@ -367,7 +367,7 @@
 			</a>
 	</li><li data-astro-cid-av576swa>
 		<a href="/getting-started/app/neurodeskapp/" data-astro-cid-av576swa>
-				<span data-astro-cid-av576swa>Neurodesk App</span>
+				<span data-astro-cid-av576swa>Sciget App</span>
 				
 			</a>
 	</li><li data-astro-cid-av576swa>
@@ -789,7 +789,7 @@
 	<div class="sl-container" data-astro-cid-znb4gady>
 								<div class="sl-markdown-content"><p>NeurodeskAppX runs Neurodesktop without Docker, Podman, or administrator privileges. It is a standalone application that can run from any writable folder.</p>
 <p>It uses <a href="https://github.com/tinyrange/crumblecracker">CrumbleCracker</a>, a lightweight Linux virtual machine runtime that runs inside the application. You do not need to install a separate runtime or daemon.</p>
-<aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>If you have admin/root access and can install a container engine, use the <a href="/getting-started/app/neurodeskapp/">standard Neurodesk App</a> instead.</p></div></aside>
+<aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>If you have admin/root access and can install a container engine, use the <a href="/getting-started/app/neurodeskapp/">standard Sciget App</a> instead.</p></div></aside>
 <div class="sl-heading-wrapper level-h2"><h2 id="before-you-begin">Before you begin</h2><a class="sl-anchor-link" href="#before-you-begin"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="true">Section titled “Before you begin”</span></a></div>
 
 
@@ -913,7 +913,7 @@
 <ul>
 <li><strong>SSH access:</strong> Adds a managed SSH entry so you can run <code dir="auto">ssh neurodesk</code> while NeurodeskAppX is open.</li>
 <li><strong>System install:</strong> Stores application data in your user cache. Leave this off to keep the data beside the application in portable mode. Neither option requires administrator access.</li>
-<li><strong>Shared folder:</strong> Selects the host folder available inside Neurodesktop. The default is <code dir="auto">~/neurodesktop-storage</code>, which is also used by the standard Neurodesk App.</li>
+<li><strong>Shared folder:</strong> Selects the host folder available inside Neurodesktop. The default is <code dir="auto">~/neurodesktop-storage</code>, which is also used by the standard Sciget App.</li>
 <li><strong>Advanced:</strong> Lets you change the memory and vCPU allocation. Builds with experimental GPU support also show the GPU option on Apple Silicon macOS. NeurodeskAppX remembers these settings for later launches.</li>
 </ul>
 <p>Once the required checks pass, select <strong>Download &amp; start</strong>, <strong>Start NeurodeskAppX</strong>, or <strong>Update &amp; start</strong>, depending on the displayed state. Select <strong>Skip</strong> to start without applying an available update.</p>
@@ -952,7 +952,7 @@
 <div class="sl-heading-wrapper level-h2"><h2 id="data-and-installation-modes">Data and installation modes</h2><a class="sl-anchor-link" href="#data-and-installation-modes"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="true">Section titled “Data and installation modes”</span></a></div>
 <div class="sl-heading-wrapper level-h3"><h3 id="shared-data">Shared data</h3><a class="sl-anchor-link" href="#shared-data"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="true">Section titled “Shared data”</span></a></div>
 <p>Inside NeurodeskAppX, the shared host folder is available at <code dir="auto">/neurodesktop-storage</code> and <code dir="auto">/home/jovyan/neurodesktop-storage</code>. The underlying mount is <code dir="auto">/vmsh-neurodesktop-storage</code>.</p>
-<p>No extra configuration is needed to share the default folder with the standard Neurodesk App. If the standard App uses a custom storage location, select the same folder in NeurodeskAppX and make sure your account can read and write it. The standard App’s optional <strong>Additional Directory</strong>, mounted at <code dir="auto">/home/jovyan/data</code>, is separate.</p>
+<p>No extra configuration is needed to share the default folder with the standard Sciget App. If the standard App uses a custom storage location, select the same folder in NeurodeskAppX and make sure your account can read and write it. The standard App’s optional <strong>Additional Directory</strong>, mounted at <code dir="auto">/home/jovyan/data</code>, is separate.</p>
 <p>Save important datasets and results in the shared folder so they remain independent of the app and its downloaded desktop image. See <a href="/getting-started/neurodesktop/storage/#local-storage">Data Storage</a> for more guidance.</p>
 <div class="sl-heading-wrapper level-h3"><h3 id="application-data">Application data</h3><a class="sl-anchor-link" href="#application-data"><span aria-hidden="true" class="sl-anchor-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="m12.11 15.39-3.88 3.88a2.52 2.52 0 0 1-3.5 0 2.47 2.47 0 0 1 0-3.5l3.88-3.88a1 1 0 1 0-1.42-1.42l-3.88 3.89a4.48 4.48 0 0 0 6.33 6.33l3.89-3.88a1 1 0 0 0-1.42-1.42m8.58-12.08a4.49 4.49 0 0 0-6.33 0l-3.89 3.88a1 1 0 1 0 1.42 1.42l3.88-3.88a2.52 2.52 0 0 1 3.5 0 2.47 2.47 0 0 1 0 3.5l-3.88 3.88a1 1 0 0 0 0 1.42 1 1 0 0 0 1.42 0l3.88-3.89a4.49 4.49 0 0 0 0-6.33M8.83 15.17a1 1 0 0 0 .71.29 1 1 0 0 0 .71-.29l4.92-4.92a1 1 0 1 0-1.42-1.42l-4.92 4.92a1 1 0 0 0 0 1.42"></path></svg></span><span class="sr-only" data-pagefind-ignore="true">Section titled “Application data”</span></a></div>
 <p>Both modes run without admin/root access:</p>
@@ -975,7 +975,7 @@
 		<span data-astro-cid-kogzuiax>
 			Previous
 			<br data-astro-cid-kogzuiax>
-			<span class="link-title" data-astro-cid-kogzuiax>Neurodesk App</span>
+			<span class="link-title" data-astro-cid-kogzuiax>Sciget App</span>
 		</span>
 	</a>
 	<a href="/getting-started/app/troubleshooting/" rel="next" data-astro-cid-kogzuiax>

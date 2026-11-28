@@ -134,7 +134,7 @@
 </button>
 		<script type="module">var e=class extends HTMLElement{constructor(){super();let e=matchMedia(`(min-width: 50em)`),t=()=>{this.popover=e.matches?null:`auto`};t(),e.addEventListener(`change`,()=>t()),this.addEventListener(`toggle`,({newState:e})=>this.trapFocus(e===`open`))}trapFocus(e){document.querySelectorAll(`.main-frame, .sl-skip-link`).forEach(t=>{t.toggleAttribute(`inert`,e)})}};customElements.define(`sl-sidebar-pane`,e);</script>
 		<sl-sidebar-pane popover id="starlight__sidebar" class="sidebar-pane" data-astro-cid-ruo7iavb="true">
-			<div class="sidebar-content sl-flex" data-astro-cid-ruo7iavb><sl-sidebar-state-persist data-hash="0gc4dj3" data-astro-cid-dgkxr2q3="true">
+			<div class="sidebar-content sl-flex" data-astro-cid-ruo7iavb><sl-sidebar-state-persist data-hash="1nxlvi9" data-astro-cid-dgkxr2q3="true">
 	<script aria-hidden="true">
 		(() => {
 			try {
@@ -249,7 +249,7 @@
 			</a>
 	</li><li data-astro-cid-av576swa>
 		<a href="/getting-started/app/neurodeskapp/" data-astro-cid-av576swa>
-				<span data-astro-cid-av576swa>Neurodesk App</span>
+				<span data-astro-cid-av576swa>Sciget App</span>
 				
 			</a>
 	</li><li data-astro-cid-av576swa>
@@ -367,7 +367,7 @@
 			</a>
 	</li><li data-astro-cid-av576swa>
 		<a href="/getting-started/app/neurodeskapp/" data-astro-cid-av576swa>
-				<span data-astro-cid-av576swa>Neurodesk App</span>
+				<span data-astro-cid-av576swa>Sciget App</span>
 				
 			</a>
 	</li><li data-astro-cid-av576swa>
@@ -761,10 +761,10 @@
 <p>How your data is stored in Neurodesk depends on where you are running it:</p>
 <ul>
 <li>
-<p><strong>Local (Neurodesk App on your own machine):</strong> Storage is directly linked to your host computer through the <code dir="auto">/neurodesktop-storage</code> directory. Your data persists for as long as you keep it: nothing is automatically deleted. The amount of available space depends on your local disk setup.</p>
+<p><strong>Local (Sciget App on your own machine):</strong> Storage is directly linked to your host computer through the <code dir="auto">/neurodesktop-storage</code> directory. Your data persists for as long as you keep it: nothing is automatically deleted. The amount of available space depends on your local disk setup.</p>
 </li>
 <li>
-<p><strong>Play (Neurodesk App cloud-hosted):</strong> Each user is allocated a fixed amount of storage space. You can check how much of your allocation you are using from within the Play environment. Be aware that data on Play is <strong>deleted after 30 days of inactivity</strong>, so make sure to back up any important files using the cloud storage or data transfer methods described below.</p>
+<p><strong>Play (cloud-hosted Neurodesktop):</strong> Each user is allocated a fixed amount of storage space. You can check how much of your allocation you are using from within the Play environment. Be aware that data on Play is <strong>deleted after 30 days of inactivity</strong>, so make sure to back up any important files using the cloud storage or data transfer methods described below.</p>
 </li>
 <li>
 <p><strong>HPC (high-performance computing):</strong> Storage depends entirely on your institution and how Neurodesk has been set up by your system administrators. Typically, Neurodesk will be configured to bind-mount your institution’s existing storage infrastructure (e.g. scratch, group, or project directories).</p>
@@ -836,7 +836,7 @@
 <p>The <code dir="auto">-v C:/neurodesktop-storage:/neurodesktop-storage</code> part of the docker command links the directory <code dir="auto">neurodesktop-storage</code> on the C drive of your Windows computer to <code dir="auto">/neurodesktop-storage</code> inside the desktop environment. Everything you store in there will be available inside the desktop and on the host computer.</p>
 <p>You can also mount additional directories by adding another <code dir="auto">-v</code> parameter set (e.g. <code dir="auto">-v D:/moredata:/data</code>), which will mount the directory <code dir="auto">moredata</code> from your D drive to <code dir="auto">/data</code> inside Neurodesktop.</p>
 <aside aria-label="Note" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note</p><div class="starlight-aside__content"><p>The mountpoint inside Neurodesktop needs to be named <code dir="auto">/data</code>, otherwise the applications will not see the files without modifying the <code dir="auto">SINGULARITY_BINDPATH</code> variable in your <code dir="auto">.bashrc</code>.</p></div></aside>
-<p>If you are using the Neurodesk App, you can set an additional storage location through the <a href="/getting-started/app/neurodeskapp/#add-a-custom-data-directory">settings</a>.</p>
+<p>If you are using the Sciget App, you can set an additional storage location through the <a href="/getting-started/app/neurodeskapp/#add-a-custom-data-directory">settings</a>.</p>
 <p>If you are starting Neurodesk through the command line, here is an example for Windows adding another storage directory:</p>
 <div class="expressive-code"><link rel="stylesheet" href="/_astro/ec.w36nc.css"><script type="module" src="/_astro/ec.0vx5m.js"></script><figure class="frame is-terminal not-content"><figcaption class="header"><span class="title"></span><span class="sr-only">Terminal window</span></figcaption><pre data-language="cmd"><code><div class="ec-line"><div class="code"><span style="--0:#D6DEEB;--1:#403F53">docker run --shm-size=1gb -it --privileged --user=root --name neurodesktop -v C:/neurodesktop-storage:/neurodesktop-storage -v D:/moredata:/data -p 8888:8888 -e NEURODESKTOP_VERSION=</span><mark><span style="--0:#D6DEEB;--1:#403F53">2026-11-20</span></mark><span style="--0:#D6DEEB;--1:#403F53"> vnmd/neurodesktop:</span><mark><span style="--0:#D6DEEB;--1:#403F53">2026-11-20</span></mark></div></div></code></pre><div class="copy"><div aria-live="polite"></div><button title="Copy to clipboard" data-copied="Copied!" data-code="docker run --shm-size=1gb -it --privileged --user=root --name neurodesktop -v C:/neurodesktop-storage:/neurodesktop-storage -v D:/moredata:/data -p 8888:8888 -e NEURODESKTOP_VERSION=2026-11-20 vnmd/neurodesktop:2026-11-20"><div></div></button></div></figure></div>
 <aside aria-label="Note for Windows users" class="starlight-aside starlight-aside--note"><p class="starlight-aside__title" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" class="starlight-aside__icon"><path d="M12 11a1 1 0 0 0-1 1v4a1 1 0 0 0 2 0v-4a1 1 0 0 0-1-1Zm.38-3.92a1 1 0 0 0-.76 0 1 1 0 0 0-.33.21 1.15 1.15 0 0 0-.21.33 1 1 0 0 0 .21 1.09c.097.088.209.16.33.21A1 1 0 0 0 13 8a1.05 1.05 0 0 0-.29-.71 1 1 0 0 0-.33-.21ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16.001A8 8 0 0 1 12 20Z"></path></svg>Note for Windows users</p><div class="starlight-aside__content"><p>Connecting network shares from Windows to Neurodesk can cause problems, so be careful when attempting this. Also, be aware that processing large amounts of files stored on a Windows filesystem inside Neurodesk will come with a performance penalty due to the filesystem translation in the background. One option to get around these problems is to directly access your storage infrastructure inside Neurodesk.</p></div></aside>
