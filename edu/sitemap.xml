@@ -140,6 +140,9 @@
     <loc>http://pre.render/examples/structural-imaging/freesurfer</loc>
   </url>
   <url>
+    <loc>http://pre.render/examples/structural-imaging/histo2mri</loc>
+  </url>
+  <url>
     <loc>http://pre.render/examples/structural-imaging/sct-toolbox</loc>
   </url>
   <url>
@@ -177,6 +180,9 @@
   </url>
   <url>
     <loc>http://pre.render/examples/workflows/papermill-slurm-submission-example</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/examples/workflows/protoqc</loc>
   </url>
   <url>
     <loc>http://pre.render/examples/workflows/pydra-preproc-ants</loc>
