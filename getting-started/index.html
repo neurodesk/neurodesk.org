@@ -1066,7 +1066,7 @@
 --add-host=host.docker.internal:host-gateway \
 -e OLLAMA_HOST=&quot;http://host.docker.internal:11434&quot; \
 -e NB_UID=&quot;$(id -u)&quot; -e NB_GID=&quot;$(id -g)&quot; \
--p 8888:8888 \
+-p 127.0.0.1:8888:8888 \
 -e NEURODESKTOP_VERSION=<mark class="fake-token">2026-12-18</mark> \
 ghcr.io/neurodesk/neurodesktop/neurodesktop:<mark class="fake-token">2026-12-18</mark></pre></div></div>
 <p>The current stable release is <strong>2026-12-18</strong>. We regularly update Neurodesktop for performance and software updates. Check the <a href="/overview/release-history">release history</a> for past releases. To upgrade your container, replace the release number with your desired version. For replicable analyses, share the stable release number you used so others can recreate your environment.</p>
