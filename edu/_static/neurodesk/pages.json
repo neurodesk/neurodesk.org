@@ -1,0 +1,38 @@
+{
+ "pages": {
+  "examples/electrophysiology/eeg-with-mne/": {
+   "host": "mne",
+   "python": "/opt/miniconda-latest/envs/mne-*/bin/python"
+  },
+  "examples/template/": {
+   "host": "neurodesktop-lite"
+  },
+  "examples/workflows/magic-commands/": {
+   "host": "neurodesktop-lite",
+   "staticFile": "static/7a31e7e076a078fd.json"
+  },
+  "examples/workflows/pybids/": {
+   "host": "neurodesktop-lite",
+   "data": {
+    "maxFileMB": 1
+   }
+  },
+  "tutorials/about-neurodesk/myst-neurodesk/": {
+   "host": "neurodesktop-lite"
+  },
+  "tutorials/about-neurodesk/rise-slideshow/": {
+   "host": "neurodesktop-lite"
+  },
+  "tutorials/about-neurodesk/accessing-neurodesk-tools/": {
+   "host": "neurodesktop-lite",
+   "staticFile": "static/f812a4bd282bd7ca.json"
+  },
+  "tutorials/phase-processing/swi/": {
+   "host": "neurodesktop-lite",
+   "staticFile": "static/04a0b84bc4f0f451.json"
+  },
+  "tutorials/phase-processing/unwrapping/": {
+   "host": "neurodesktop-lite"
+  }
+ }
+}
