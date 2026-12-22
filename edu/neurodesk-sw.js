@@ -13,7 +13,7 @@ const scope = new URL(self.registration.scope);
 const runtimePrefix = new URL("_static/neurodesk/", scope).pathname;
 const widgetsPrefix = new URL("_static/widgets/", scope).pathname;
 // Replaced at build time by build_book.py with a JSON array of interactive routes.
-const INLINED_ROUTES = ["examples/electrophysiology/eeg-with-mne/", "examples/template/", "examples/workflows/magic-commands/", "examples/workflows/pybids/", "tutorials/about-neurodesk/accessing-neurodesk-tools/", "tutorials/about-neurodesk/myst-neurodesk/", "tutorials/about-neurodesk/rise-slideshow/", "tutorials/phase-processing/swi/", "tutorials/phase-processing/unwrapping/"];
+const INLINED_ROUTES = ["examples/electrophysiology/eeg-with-mne/", "examples/template/", "examples/workflows/bids-conversion/", "examples/workflows/magic-commands/", "examples/workflows/pybids/", "tutorials/about-neurodesk/accessing-neurodesk-tools/", "tutorials/about-neurodesk/myst-neurodesk/", "tutorials/about-neurodesk/rise-slideshow/", "tutorials/phase-processing/swi/", "tutorials/phase-processing/unwrapping/"];
 let interactive;
 
 function routes() {

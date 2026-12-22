@@ -17,6 +17,10 @@
     "maxFileMB": 1
    }
   },
+  "examples/workflows/bids-conversion/": {
+   "host": "neurodesktop-lite",
+   "staticFile": "static/8d88f5ee90fddab4.json"
+  },
   "tutorials/about-neurodesk/myst-neurodesk/": {
    "host": "neurodesktop-lite"
   },

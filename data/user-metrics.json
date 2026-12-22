@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T06:20:51Z",
+  "generatedAt": "2026-12-22T04:55:20Z",
   "source": "Google Analytics 4",
   "periodDays": 30,
-  "totalUsers": 78372,
-  "periodUsers": 4329,
-  "periodSessions": 5756,
-  "periodPageViews": 11109,
+  "totalUsers": 78509,
+  "periodUsers": 4353,
+  "periodSessions": 5810,
+  "periodPageViews": 11281,
   "months": [
     {
       "month": "2023-05",
@@ -224,75 +224,75 @@
     },
     {
       "month": "2026-12",
-      "newUsers": 2983,
-      "cumulativeUsers": 79504
+      "newUsers": 3122,
+      "cumulativeUsers": 79643
     }
   ],
   "countries": [
     {
       "code": "US",
       "name": "United States",
-      "users": 18131
+      "users": 18163
     },
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 12614
+      "users": 12650
     },
     {
       "code": "CN",
       "name": "China",
-      "users": 10833
+      "users": 10847
     },
     {
       "code": "AU",
       "name": "Australia",
-      "users": 6396
+      "users": 6398
     },
     {
       "code": "DE",
       "name": "Germany",
-      "users": 3951
+      "users": 3953
     },
     {
       "code": "GB",
       "name": "United Kingdom",
-      "users": 2285
+      "users": 2290
     },
     {
       "code": "CA",
       "name": "Canada",
-      "users": 2187
+      "users": 2188
     },
     {
       "code": "FR",
       "name": "France",
-      "users": 1640
+      "users": 1642
     },
     {
       "code": "IN",
       "name": "India",
-      "users": 1625
+      "users": 1626
     },
     {
       "code": "IT",
       "name": "Italy",
-      "users": 1327
+      "users": 1331
     },
     {
       "code": "JP",
       "name": "Japan",
-      "users": 1205
+      "users": 1206
     },
     {
       "code": "NL",
       "name": "Netherlands",
-      "users": 1196
+      "users": 1197
     },
     {
       "code": "AT",
       "name": "Austria",
-      "users": 1140
+      "users": 1142
     },
     {
       "code": "CH",
@@ -302,17 +302,17 @@
     {
       "code": "ES",
       "name": "Spain",
-      "users": 1018
+      "users": 1020
     },
     {
       "code": "BR",
       "name": "Brazil",
-      "users": 950
+      "users": 952
     },
     {
       "code": "BE",
       "name": "Belgium",
-      "users": 917
+      "users": 918
     },
     {
       "code": "KR",
@@ -327,7 +327,7 @@
     {
       "code": "TR",
       "name": "T\u00fcrkiye",
-      "users": 667
+      "users": 668
     },
     {
       "code": "VN",
@@ -337,7 +337,7 @@
     {
       "code": "PL",
       "name": "Poland",
-      "users": 563
+      "users": 566
     },
     {
       "code": "TW",
@@ -347,7 +347,7 @@
     {
       "code": "RU",
       "name": "Russia",
-      "users": 525
+      "users": 527
     },
     {
       "code": "MX",
@@ -367,12 +367,12 @@
     {
       "code": "PH",
       "name": "Philippines",
-      "users": 419
+      "users": 420
     },
     {
       "code": "IL",
       "name": "Israel",
-      "users": 383
+      "users": 384
     },
     {
       "code": "NZ",
@@ -387,7 +387,7 @@
     {
       "code": "ID",
       "name": "Indonesia",
-      "users": 279
+      "users": 281
     },
     {
       "code": "CO",
@@ -412,12 +412,12 @@
     {
       "code": "FI",
       "name": "Finland",
-      "users": 231
+      "users": 232
     },
     {
       "code": "PK",
       "name": "Pakistan",
-      "users": 224
+      "users": 225
     },
     {
       "code": "AR",
@@ -427,7 +427,7 @@
     {
       "code": "IE",
       "name": "Ireland",
-      "users": 206
+      "users": 207
     },
     {
       "code": "ZA",
@@ -437,7 +437,7 @@
     {
       "code": "CL",
       "name": "Chile",
-      "users": 172
+      "users": 173
     },
     {
       "code": "NO",
@@ -455,14 +455,14 @@
       "users": 163
     },
     {
+      "code": "BD",
+      "name": "Bangladesh",
+      "users": 161
+    },
+    {
       "code": "GR",
       "name": "Greece",
       "users": 160
-    },
-    {
-      "code": "BD",
-      "name": "Bangladesh",
-      "users": 159
     },
     {
       "code": "NG",
@@ -470,19 +470,19 @@
       "users": 136
     },
     {
+      "code": "MY",
+      "name": "Malaysia",
+      "users": 124
+    },
+    {
       "code": "TH",
       "name": "Thailand",
       "users": 124
     },
     {
-      "code": "MY",
-      "name": "Malaysia",
-      "users": 123
-    },
-    {
       "code": "IQ",
       "name": "Iraq",
-      "users": 120
+      "users": 121
     },
     {
       "code": "MA",
@@ -517,7 +517,7 @@
     {
       "code": "DZ",
       "name": "Algeria",
-      "users": 65
+      "users": 66
     },
     {
       "code": "PE",
@@ -537,7 +537,7 @@
     {
       "code": "EC",
       "name": "Ecuador",
-      "users": 49
+      "users": 50
     },
     {
       "code": "TN",
@@ -585,6 +585,11 @@
       "users": 29
     },
     {
+      "code": "NP",
+      "name": "Nepal",
+      "users": 29
+    },
+    {
       "code": "PY",
       "name": "Paraguay",
       "users": 29
@@ -602,11 +607,6 @@
     {
       "code": "LB",
       "name": "Lebanon",
-      "users": 28
-    },
-    {
-      "code": "NP",
-      "name": "Nepal",
       "users": 28
     },
     {
@@ -720,6 +720,11 @@
       "users": 14
     },
     {
+      "code": "CY",
+      "name": "Cyprus",
+      "users": 13
+    },
+    {
       "code": "AM",
       "name": "Armenia",
       "users": 12
@@ -732,11 +737,6 @@
     {
       "code": "CM",
       "name": "Cameroon",
-      "users": 12
-    },
-    {
-      "code": "CY",
-      "name": "Cyprus",
       "users": 12
     },
     {
@@ -1119,67 +1119,67 @@
     {
       "code": "SG",
       "name": "Singapore",
-      "users": 1304
+      "users": 1309
     },
     {
       "code": "US",
       "name": "United States",
-      "users": 810
+      "users": 813
     },
     {
       "code": "CN",
       "name": "China",
-      "users": 375
+      "users": 382
     },
     {
       "code": "AU",
       "name": "Australia",
-      "users": 268
+      "users": 267
     },
     {
       "code": "DE",
       "name": "Germany",
-      "users": 150
+      "users": 147
     },
     {
       "code": "IN",
       "name": "India",
-      "users": 143
+      "users": 144
     },
     {
       "code": "GB",
       "name": "United Kingdom",
-      "users": 123
+      "users": 125
     },
     {
       "code": "FR",
       "name": "France",
-      "users": 108
+      "users": 110
     },
     {
       "code": "BR",
       "name": "Brazil",
-      "users": 94
+      "users": 95
     },
     {
       "code": "CA",
       "name": "Canada",
-      "users": 93
+      "users": 90
     },
     {
       "code": "JP",
       "name": "Japan",
-      "users": 58
+      "users": 56
     },
     {
       "code": "IT",
       "name": "Italy",
-      "users": 53
+      "users": 54
     },
     {
       "code": "NL",
       "name": "Netherlands",
-      "users": 53
+      "users": 51
     },
     {
       "code": "MX",
@@ -1199,22 +1199,22 @@
     {
       "code": "ES",
       "name": "Spain",
-      "users": 35
+      "users": 37
     },
     {
       "code": "BE",
       "name": "Belgium",
-      "users": 34
+      "users": 36
     },
     {
       "code": "IE",
       "name": "Ireland",
-      "users": 31
+      "users": 32
     },
     {
       "code": "AR",
       "name": "Argentina",
-      "users": 28
+      "users": 26
     },
     {
       "code": "NZ",
@@ -1222,24 +1222,24 @@
       "users": 25
     },
     {
-      "code": "PK",
-      "name": "Pakistan",
-      "users": 23
-    },
-    {
       "code": "PL",
       "name": "Poland",
-      "users": 22
+      "users": 25
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "users": 24
     },
     {
       "code": "AT",
       "name": "Austria",
-      "users": 21
+      "users": 23
     },
     {
       "code": "RU",
       "name": "Russia",
-      "users": 20
+      "users": 22
     },
     {
       "code": "KR",
@@ -1249,7 +1249,7 @@
     {
       "code": "VN",
       "name": "Vietnam",
-      "users": 19
+      "users": 18
     },
     {
       "code": "CO",
@@ -1257,8 +1257,13 @@
       "users": 17
     },
     {
-      "code": "TR",
-      "name": "T\u00fcrkiye",
+      "code": "BD",
+      "name": "Bangladesh",
+      "users": 16
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
       "users": 16
     },
     {
@@ -1272,24 +1277,14 @@
       "users": 15
     },
     {
-      "code": "BD",
-      "name": "Bangladesh",
-      "users": 14
-    },
-    {
-      "code": "ID",
-      "name": "Indonesia",
-      "users": 14
+      "code": "TR",
+      "name": "T\u00fcrkiye",
+      "users": 15
     },
     {
       "code": "AE",
       "name": "United Arab Emirates",
       "users": 12
-    },
-    {
-      "code": "IR",
-      "name": "Iran",
-      "users": 11
     },
     {
       "code": "PE",
@@ -1302,6 +1297,21 @@
       "users": 10
     },
     {
+      "code": "EC",
+      "name": "Ecuador",
+      "users": 9
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "users": 9
+    },
+    {
+      "code": "IR",
+      "name": "Iran",
+      "users": 9
+    },
+    {
       "code": "TW",
       "name": "Taiwan",
       "users": 9
@@ -1312,13 +1322,8 @@
       "users": 8
     },
     {
-      "code": "EC",
-      "name": "Ecuador",
-      "users": 8
-    },
-    {
-      "code": "FI",
-      "name": "Finland",
+      "code": "PH",
+      "name": "Philippines",
       "users": 8
     },
     {
@@ -1342,13 +1347,23 @@
       "users": 7
     },
     {
-      "code": "PH",
-      "name": "Philippines",
-      "users": 7
+      "code": "DZ",
+      "name": "Algeria",
+      "users": 6
     },
     {
       "code": "EG",
       "name": "Egypt",
+      "users": 6
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "users": 6
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
       "users": 6
     },
     {
@@ -1362,31 +1377,6 @@
       "users": 6
     },
     {
-      "code": "DK",
-      "name": "Denmark",
-      "users": 5
-    },
-    {
-      "code": "DZ",
-      "name": "Algeria",
-      "users": 5
-    },
-    {
-      "code": "IL",
-      "name": "Israel",
-      "users": 5
-    },
-    {
-      "code": "IQ",
-      "name": "Iraq",
-      "users": 5
-    },
-    {
-      "code": "TH",
-      "name": "Thailand",
-      "users": 5
-    },
-    {
       "code": "TN",
       "name": "Tunisia",
       "users": 5
@@ -1395,6 +1385,11 @@
       "code": "VE",
       "name": "Venezuela",
       "users": 5
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "users": 4
     },
     {
       "code": "GT",
@@ -1442,6 +1437,11 @@
       "users": 3
     },
     {
+      "code": "TH",
+      "name": "Thailand",
+      "users": 3
+    },
+    {
       "code": "UA",
       "name": "Ukraine",
       "users": 3
@@ -1459,6 +1459,11 @@
     {
       "code": "CR",
       "name": "Costa Rica",
+      "users": 2
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
       "users": 2
     },
     {
@@ -1537,11 +1542,6 @@
       "users": 1
     },
     {
-      "code": "CY",
-      "name": "Cyprus",
-      "users": 1
-    },
-    {
       "code": "EE",
       "name": "Estonia",
       "users": 1
@@ -1572,8 +1572,8 @@
       "users": 1
     },
     {
-      "code": "MT",
-      "name": "Malta",
+      "code": "NP",
+      "name": "Nepal",
       "users": 1
     },
     {
@@ -1594,11 +1594,6 @@
     {
       "code": "SD",
       "name": "Sudan",
-      "users": 1
-    },
-    {
-      "code": "SI",
-      "name": "Slovenia",
       "users": 1
     },
     {
@@ -1625,10 +1620,10 @@
         "pagePathPrefix": "/edu"
       },
       "trackingStartDate": "2025-12-18",
-      "totalUsers": 5376,
-      "periodUsers": 719,
-      "periodSessions": 890,
-      "periodPageViews": 1220,
+      "totalUsers": 5410,
+      "periodUsers": 734,
+      "periodSessions": 907,
+      "periodPageViews": 1236,
       "months": [
         {
           "month": "2025-12",
@@ -1692,30 +1687,30 @@
         },
         {
           "month": "2026-12",
-          "newUsers": 475,
-          "cumulativeUsers": 4620
+          "newUsers": 508,
+          "cumulativeUsers": 4653
         }
       ],
       "countries": [
         {
           "code": "SG",
           "name": "Singapore",
-          "users": 1502
+          "users": 1511
         },
         {
           "code": "US",
           "name": "United States",
-          "users": 1180
+          "users": 1186
         },
         {
           "code": "CN",
           "name": "China",
-          "users": 407
+          "users": 412
         },
         {
           "code": "DE",
           "name": "Germany",
-          "users": 290
+          "users": 291
         },
         {
           "code": "AU",
@@ -1725,7 +1720,7 @@
         {
           "code": "GB",
           "name": "United Kingdom",
-          "users": 174
+          "users": 176
         },
         {
           "code": "FR",
@@ -1743,14 +1738,14 @@
           "users": 111
         },
         {
-          "code": "NL",
-          "name": "Netherlands",
+          "code": "IT",
+          "name": "Italy",
           "users": 86
         },
         {
-          "code": "IT",
-          "name": "Italy",
-          "users": 85
+          "code": "NL",
+          "name": "Netherlands",
+          "users": 86
         },
         {
           "code": "JP",
@@ -1770,7 +1765,12 @@
         {
           "code": "AT",
           "name": "Austria",
-          "users": 63
+          "users": 64
+        },
+        {
+          "code": "ES",
+          "name": "Spain",
+          "users": 50
         },
         {
           "code": "KR",
@@ -1778,14 +1778,9 @@
           "users": 50
         },
         {
-          "code": "ES",
-          "name": "Spain",
-          "users": 49
-        },
-        {
           "code": "TR",
           "name": "T\u00fcrkiye",
-          "users": 43
+          "users": 44
         },
         {
           "code": "HK",
@@ -1795,12 +1790,12 @@
         {
           "code": "PL",
           "name": "Poland",
-          "users": 37
+          "users": 39
         },
         {
           "code": "BE",
           "name": "Belgium",
-          "users": 36
+          "users": 37
         },
         {
           "code": "TW",
@@ -1815,7 +1810,7 @@
         {
           "code": "IL",
           "name": "Israel",
-          "users": 26
+          "users": 27
         },
         {
           "code": "SE",
@@ -1855,7 +1850,7 @@
         {
           "code": "FI",
           "name": "Finland",
-          "users": 17
+          "users": 18
         },
         {
           "code": "IE",
@@ -1880,7 +1875,7 @@
         {
           "code": "BD",
           "name": "Bangladesh",
-          "users": 11
+          "users": 12
         },
         {
           "code": "ZA",
@@ -1903,6 +1898,11 @@
           "users": 10
         },
         {
+          "code": "IQ",
+          "name": "Iraq",
+          "users": 9
+        },
+        {
           "code": "MA",
           "name": "Morocco",
           "users": 9
@@ -1915,11 +1915,6 @@
         {
           "code": "HU",
           "name": "Hungary",
-          "users": 8
-        },
-        {
-          "code": "IQ",
-          "name": "Iraq",
           "users": 8
         },
         {
@@ -2210,10 +2205,10 @@
         ]
       },
       "trackingStartDate": "2026-07-08",
-      "totalUsers": 704,
-      "periodUsers": 98,
-      "periodSessions": 147,
-      "periodPageViews": 566,
+      "totalUsers": 707,
+      "periodUsers": 100,
+      "periodSessions": 150,
+      "periodPageViews": 601,
       "months": [
         {
           "month": "2026-07",
@@ -2242,15 +2237,15 @@
         },
         {
           "month": "2026-12",
-          "newUsers": 43,
-          "cumulativeUsers": 487
+          "newUsers": 46,
+          "cumulativeUsers": 490
         }
       ],
       "countries": [
         {
           "code": "US",
           "name": "United States",
-          "users": 271
+          "users": 272
         },
         {
           "code": "IN",
@@ -2290,7 +2285,7 @@
         {
           "code": "GB",
           "name": "United Kingdom",
-          "users": 18
+          "users": 19
         },
         {
           "code": "JP",
@@ -2458,6 +2453,11 @@
           "users": 2
         },
         {
+          "code": "EC",
+          "name": "Ecuador",
+          "users": 2
+        },
+        {
           "code": "EE",
           "name": "Estonia",
           "users": 2
@@ -2500,11 +2500,6 @@
         {
           "code": "CR",
           "name": "Costa Rica",
-          "users": 1
-        },
-        {
-          "code": "EC",
-          "name": "Ecuador",
           "users": 1
         },
         {
@@ -2592,8 +2587,8 @@
       "trackingStartDate": "2026-07-08",
       "totalUsers": 248,
       "periodUsers": 45,
-      "periodSessions": 92,
-      "periodPageViews": 230,
+      "periodSessions": 94,
+      "periodPageViews": 235,
       "months": [
         {
           "month": "2026-07",
@@ -3118,7 +3113,7 @@
         }
       },
       "trackingStartDate": "2026-07-12",
-      "totalUsers": 434,
+      "totalUsers": 439,
       "periodUsers": 185,
       "periodSessions": 222,
       "periodPageViews": 275,
@@ -3150,15 +3145,15 @@
         },
         {
           "month": "2026-12",
-          "newUsers": 109,
-          "cumulativeUsers": 326
+          "newUsers": 113,
+          "cumulativeUsers": 330
         }
       ],
       "countries": [
         {
           "code": "CN",
           "name": "China",
-          "users": 180
+          "users": 184
         },
         {
           "code": "US",
@@ -3241,6 +3236,11 @@
           "users": 4
         },
         {
+          "code": "CL",
+          "name": "Chile",
+          "users": 3
+        },
+        {
           "code": "IL",
           "name": "Israel",
           "users": 3
@@ -3263,11 +3263,6 @@
         {
           "code": "AR",
           "name": "Argentina",
-          "users": 2
-        },
-        {
-          "code": "CL",
-          "name": "Chile",
           "users": 2
         },
         {
@@ -3436,10 +3431,10 @@
         }
       },
       "trackingStartDate": "2026-09-19",
-      "totalUsers": 168,
-      "periodUsers": 78,
-      "periodSessions": 141,
-      "periodPageViews": 214,
+      "totalUsers": 169,
+      "periodUsers": 77,
+      "periodSessions": 139,
+      "periodPageViews": 212,
       "months": [
         {
           "month": "2026-09",
@@ -3501,7 +3496,7 @@
         {
           "code": "ES",
           "name": "Spain",
-          "users": 7
+          "users": 8
         },
         {
           "code": "IE",
@@ -3679,9 +3674,9 @@
       },
       "trackingStartDate": "2026-09-15",
       "totalUsers": 133,
-      "periodUsers": 60,
-      "periodSessions": 82,
-      "periodPageViews": 100,
+      "periodUsers": 55,
+      "periodSessions": 76,
+      "periodPageViews": 96,
       "months": [
         {
           "month": "2026-09",
@@ -3931,10 +3926,10 @@
         }
       },
       "trackingStartDate": "2026-09-17",
-      "totalUsers": 80,
+      "totalUsers": 81,
       "periodUsers": 45,
-      "periodSessions": 48,
-      "periodPageViews": 65,
+      "periodSessions": 49,
+      "periodPageViews": 88,
       "months": [
         {
           "month": "2026-10",
@@ -3961,7 +3956,7 @@
         {
           "code": "US",
           "name": "United States",
-          "users": 18
+          "users": 19
         },
         {
           "code": "AU",
@@ -4031,6 +4026,108 @@
       ]
     },
     {
+      "id": "webapp-mr-spectroscopy",
+      "name": "MR-spectroscopy",
+      "url": "https://webapps.neurodesk.org/mr-spectroscopy/",
+      "description": "MR-spectroscopy hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/mr-spectroscopy",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/mr-spectroscopy/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-12-07",
+      "totalUsers": 18,
+      "periodUsers": 18,
+      "periodSessions": 23,
+      "periodPageViews": 35,
+      "months": [
+        {
+          "month": "2026-12",
+          "newUsers": 10,
+          "cumulativeUsers": 10
+        }
+      ],
+      "countries": [
+        {
+          "code": "AU",
+          "name": "Australia",
+          "users": 4
+        },
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 3
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "users": 2
+        },
+        {
+          "code": "GR",
+          "name": "Greece",
+          "users": 2
+        },
+        {
+          "code": "ID",
+          "name": "Indonesia",
+          "users": 2
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "users": 2
+        },
+        {
+          "code": "SG",
+          "name": "Singapore",
+          "users": 2
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "users": 1
+        }
+      ]
+    },
+    {
       "id": "webapp-sct",
       "name": "Spinal Cord Toolbox",
       "url": "https://webapps.neurodesk.org/sct/",
@@ -4095,9 +4192,9 @@
       },
       "trackingStartDate": "2026-07-13",
       "totalUsers": 131,
-      "periodUsers": 38,
-      "periodSessions": 47,
-      "periodPageViews": 69,
+      "periodUsers": 37,
+      "periodSessions": 46,
+      "periodPageViews": 68,
       "months": [
         {
           "month": "2026-07",
@@ -4259,108 +4356,6 @@
       ]
     },
     {
-      "id": "webapp-mr-spectroscopy",
-      "name": "MR-spectroscopy",
-      "url": "https://webapps.neurodesk.org/mr-spectroscopy/",
-      "description": "MR-spectroscopy hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/mr-spectroscopy",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/mr-spectroscopy/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-12-07",
-      "totalUsers": 17,
-      "periodUsers": 17,
-      "periodSessions": 20,
-      "periodPageViews": 28,
-      "months": [
-        {
-          "month": "2026-12",
-          "newUsers": 9,
-          "cumulativeUsers": 9
-        }
-      ],
-      "countries": [
-        {
-          "code": "AU",
-          "name": "Australia",
-          "users": 4
-        },
-        {
-          "code": "DE",
-          "name": "Germany",
-          "users": 2
-        },
-        {
-          "code": "GR",
-          "name": "Greece",
-          "users": 2
-        },
-        {
-          "code": "ID",
-          "name": "Indonesia",
-          "users": 2
-        },
-        {
-          "code": "IN",
-          "name": "India",
-          "users": 2
-        },
-        {
-          "code": "SG",
-          "name": "Singapore",
-          "users": 2
-        },
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 2
-        },
-        {
-          "code": "CN",
-          "name": "China",
-          "users": 1
-        }
-      ]
-    },
-    {
       "id": "webapp-brain-extraction",
       "name": "Brain extraction",
       "url": "https://webapps.neurodesk.org/brain-extraction/",
@@ -4409,9 +4404,9 @@
       },
       "trackingStartDate": "2026-09-16",
       "totalUsers": 85,
-      "periodUsers": 27,
-      "periodSessions": 44,
-      "periodPageViews": 52,
+      "periodUsers": 26,
+      "periodSessions": 43,
+      "periodPageViews": 51,
       "months": [
         {
           "month": "2026-10",
@@ -4631,10 +4626,10 @@
         }
       },
       "trackingStartDate": "2026-07-11",
-      "totalUsers": 146,
-      "periodUsers": 25,
-      "periodSessions": 41,
-      "periodPageViews": 49,
+      "totalUsers": 147,
+      "periodUsers": 26,
+      "periodSessions": 42,
+      "periodPageViews": 50,
       "months": [
         {
           "month": "2026-07",
@@ -4676,7 +4671,7 @@
         {
           "code": "AU",
           "name": "Australia",
-          "users": 33
+          "users": 34
         },
         {
           "code": "FR",
@@ -4854,9 +4849,9 @@
       },
       "trackingStartDate": "2026-10-01",
       "totalUsers": 55,
-      "periodUsers": 24,
-      "periodSessions": 31,
-      "periodPageViews": 34,
+      "periodUsers": 23,
+      "periodSessions": 34,
+      "periodPageViews": 36,
       "months": [
         {
           "month": "2026-10",
@@ -5040,10 +5035,10 @@
         }
       },
       "trackingStartDate": "2026-07-22",
-      "totalUsers": 63,
-      "periodUsers": 22,
-      "periodSessions": 28,
-      "periodPageViews": 27,
+      "totalUsers": 64,
+      "periodUsers": 21,
+      "periodSessions": 27,
+      "periodPageViews": 26,
       "months": [
         {
           "month": "2026-10",
@@ -5057,15 +5052,15 @@
         },
         {
           "month": "2026-12",
-          "newUsers": 12,
-          "cumulativeUsers": 39
+          "newUsers": 13,
+          "cumulativeUsers": 40
         }
       ],
       "countries": [
         {
           "code": "US",
           "name": "United States",
-          "users": 16
+          "users": 17
         },
         {
           "code": "JP",
@@ -5546,6 +5541,173 @@
       ]
     },
     {
+      "id": "webapp-brain2print",
+      "name": "Brain2Print",
+      "url": "https://webapps.neurodesk.org/brain2print/",
+      "description": "Brain2Print hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/brain2print",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/brain2print/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-09-16",
+      "totalUsers": 43,
+      "periodUsers": 17,
+      "periodSessions": 19,
+      "periodPageViews": 22,
+      "months": [
+        {
+          "month": "2026-10",
+          "newUsers": 3,
+          "cumulativeUsers": 3
+        },
+        {
+          "month": "2026-11",
+          "newUsers": 8,
+          "cumulativeUsers": 11
+        },
+        {
+          "month": "2026-12",
+          "newUsers": 9,
+          "cumulativeUsers": 20
+        }
+      ],
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 13
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "users": 4
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "users": 4
+        },
+        {
+          "code": "AU",
+          "name": "Australia",
+          "users": 3
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "users": 3
+        },
+        {
+          "code": "IQ",
+          "name": "Iraq",
+          "users": 3
+        },
+        {
+          "code": "IT",
+          "name": "Italy",
+          "users": 2
+        },
+        {
+          "code": "BH",
+          "name": "Bahrain",
+          "users": 1
+        },
+        {
+          "code": "BR",
+          "name": "Brazil",
+          "users": 1
+        },
+        {
+          "code": "CH",
+          "name": "Switzerland",
+          "users": 1
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "users": 1
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "users": 1
+        },
+        {
+          "code": "HK",
+          "name": "Hong Kong",
+          "users": 1
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "users": 1
+        },
+        {
+          "code": "MX",
+          "name": "Mexico",
+          "users": 1
+        },
+        {
+          "code": "NL",
+          "name": "Netherlands",
+          "users": 1
+        },
+        {
+          "code": "QA",
+          "name": "Qatar",
+          "users": 1
+        },
+        {
+          "code": "RS",
+          "name": "Serbia",
+          "users": 1
+        },
+        {
+          "code": "SG",
+          "name": "Singapore",
+          "users": 1
+        }
+      ]
+    },
+    {
       "id": "webapp-disconnectome",
       "name": "Disconnectome",
       "url": "https://webapps.neurodesk.org/disconnectome/",
@@ -5594,9 +5756,9 @@
       },
       "trackingStartDate": "2026-09-23",
       "totalUsers": 39,
-      "periodUsers": 17,
-      "periodSessions": 22,
-      "periodPageViews": 22,
+      "periodUsers": 16,
+      "periodSessions": 21,
+      "periodPageViews": 21,
       "months": [
         {
           "month": "2026-10",
@@ -5688,173 +5850,6 @@
         {
           "code": "RO",
           "name": "Romania",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-brain2print",
-      "name": "Brain2Print",
-      "url": "https://webapps.neurodesk.org/brain2print/",
-      "description": "Brain2Print hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/brain2print",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/brain2print/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-09-16",
-      "totalUsers": 42,
-      "periodUsers": 16,
-      "periodSessions": 17,
-      "periodPageViews": 20,
-      "months": [
-        {
-          "month": "2026-10",
-          "newUsers": 3,
-          "cumulativeUsers": 3
-        },
-        {
-          "month": "2026-11",
-          "newUsers": 8,
-          "cumulativeUsers": 11
-        },
-        {
-          "month": "2026-12",
-          "newUsers": 8,
-          "cumulativeUsers": 19
-        }
-      ],
-      "countries": [
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 13
-        },
-        {
-          "code": "CA",
-          "name": "Canada",
-          "users": 4
-        },
-        {
-          "code": "FR",
-          "name": "France",
-          "users": 4
-        },
-        {
-          "code": "AU",
-          "name": "Australia",
-          "users": 3
-        },
-        {
-          "code": "IQ",
-          "name": "Iraq",
-          "users": 3
-        },
-        {
-          "code": "GB",
-          "name": "United Kingdom",
-          "users": 2
-        },
-        {
-          "code": "IT",
-          "name": "Italy",
-          "users": 2
-        },
-        {
-          "code": "BH",
-          "name": "Bahrain",
-          "users": 1
-        },
-        {
-          "code": "BR",
-          "name": "Brazil",
-          "users": 1
-        },
-        {
-          "code": "CH",
-          "name": "Switzerland",
-          "users": 1
-        },
-        {
-          "code": "CN",
-          "name": "China",
-          "users": 1
-        },
-        {
-          "code": "DE",
-          "name": "Germany",
-          "users": 1
-        },
-        {
-          "code": "HK",
-          "name": "Hong Kong",
-          "users": 1
-        },
-        {
-          "code": "IN",
-          "name": "India",
-          "users": 1
-        },
-        {
-          "code": "MX",
-          "name": "Mexico",
-          "users": 1
-        },
-        {
-          "code": "NL",
-          "name": "Netherlands",
-          "users": 1
-        },
-        {
-          "code": "QA",
-          "name": "Qatar",
-          "users": 1
-        },
-        {
-          "code": "RS",
-          "name": "Serbia",
-          "users": 1
-        },
-        {
-          "code": "SG",
-          "name": "Singapore",
           "users": 1
         }
       ]
@@ -6007,6 +6002,317 @@
       ]
     },
     {
+      "id": "webapp-medsam2",
+      "name": "MedSAM2",
+      "url": "https://webapps.neurodesk.org/medsam2/",
+      "description": "MedSAM2 hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/medsam2",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/medsam2/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-11-27",
+      "totalUsers": 12,
+      "periodUsers": 12,
+      "periodSessions": 14,
+      "periodPageViews": 18,
+      "months": [
+        {
+          "month": "2026-12",
+          "newUsers": 7,
+          "cumulativeUsers": 7
+        }
+      ],
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 6
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "users": 3
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "users": 2
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "users": 1
+        }
+      ]
+    },
+    {
+      "id": "webapp-topofit",
+      "name": "TopoFit",
+      "url": "https://webapps.neurodesk.org/topofit/",
+      "description": "TopoFit hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/topofit",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/topofit/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-09-15",
+      "totalUsers": 43,
+      "periodUsers": 12,
+      "periodSessions": 14,
+      "periodPageViews": 13,
+      "months": [
+        {
+          "month": "2026-09",
+          "newUsers": 12,
+          "cumulativeUsers": 12
+        },
+        {
+          "month": "2026-10",
+          "newUsers": 7,
+          "cumulativeUsers": 19
+        },
+        {
+          "month": "2026-11",
+          "newUsers": 5,
+          "cumulativeUsers": 24
+        },
+        {
+          "month": "2026-12",
+          "newUsers": 6,
+          "cumulativeUsers": 30
+        }
+      ],
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 29
+        },
+        {
+          "code": "AU",
+          "name": "Australia",
+          "users": 5
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "users": 2
+        },
+        {
+          "code": "ID",
+          "name": "Indonesia",
+          "users": 2
+        },
+        {
+          "code": "MX",
+          "name": "Mexico",
+          "users": 2
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "users": 1
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "users": 1
+        },
+        {
+          "code": "PK",
+          "name": "Pakistan",
+          "users": 1
+        },
+        {
+          "code": "RO",
+          "name": "Romania",
+          "users": 1
+        },
+        {
+          "code": "SG",
+          "name": "Singapore",
+          "users": 1
+        }
+      ]
+    },
+    {
+      "id": "webapp-vesselcharter",
+      "name": "VesselCharter",
+      "url": "https://webapps.neurodesk.org/vesselcharter/",
+      "description": "VesselCharter hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/vesselcharter",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/vesselcharter/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-11-26",
+      "totalUsers": 12,
+      "periodUsers": 12,
+      "periodSessions": 13,
+      "periodPageViews": 13,
+      "months": [
+        {
+          "month": "2026-11",
+          "newUsers": 4,
+          "cumulativeUsers": 4
+        },
+        {
+          "month": "2026-12",
+          "newUsers": 1,
+          "cumulativeUsers": 5
+        }
+      ],
+      "countries": [
+        {
+          "code": "AU",
+          "name": "Australia",
+          "users": 5
+        },
+        {
+          "code": "ES",
+          "name": "Spain",
+          "users": 2
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "users": 1
+        },
+        {
+          "code": "ID",
+          "name": "Indonesia",
+          "users": 1
+        },
+        {
+          "code": "IT",
+          "name": "Italy",
+          "users": 1
+        },
+        {
+          "code": "QA",
+          "name": "Qatar",
+          "users": 1
+        },
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 1
+        }
+      ]
+    },
+    {
       "id": "webapp-zarro",
       "name": "ZARRo",
       "url": "https://webapps.neurodesk.org/zarro/",
@@ -6104,10 +6410,10 @@
       ]
     },
     {
-      "id": "webapp-topofit",
-      "name": "TopoFit",
-      "url": "https://webapps.neurodesk.org/topofit/",
-      "description": "TopoFit hosted Neurodesk webapp.",
+      "id": "webapp-dcm2niix",
+      "name": "dcm2niix",
+      "url": "https://webapps.neurodesk.org/dcm2niix/",
+      "description": "dcm2niix hosted Neurodesk webapp.",
       "filters": {
         "andGroup": {
           "expressions": [
@@ -6129,7 +6435,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "EXACT",
-                        "value": "/topofit",
+                        "value": "/dcm2niix",
                         "caseSensitive": false
                       }
                     }
@@ -6139,7 +6445,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "BEGINS_WITH",
-                        "value": "/topofit/",
+                        "value": "/dcm2niix/",
                         "caseSensitive": false
                       }
                     }
@@ -6150,62 +6456,57 @@
           ]
         }
       },
-      "trackingStartDate": "2026-09-15",
-      "totalUsers": 43,
-      "periodUsers": 12,
-      "periodSessions": 16,
-      "periodPageViews": 16,
+      "trackingStartDate": "2026-10-22",
+      "totalUsers": 20,
+      "periodUsers": 11,
+      "periodSessions": 17,
+      "periodPageViews": 20,
       "months": [
         {
-          "month": "2026-09",
-          "newUsers": 12,
-          "cumulativeUsers": 12
-        },
-        {
-          "month": "2026-10",
-          "newUsers": 7,
-          "cumulativeUsers": 19
-        },
-        {
           "month": "2026-11",
-          "newUsers": 5,
-          "cumulativeUsers": 24
-        },
-        {
-          "month": "2026-12",
-          "newUsers": 6,
-          "cumulativeUsers": 30
+          "newUsers": 3,
+          "cumulativeUsers": 3
         }
       ],
       "countries": [
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 29
-        },
         {
           "code": "AU",
           "name": "Australia",
           "users": 5
         },
         {
-          "code": "CA",
-          "name": "Canada",
+          "code": "US",
+          "name": "United States",
+          "users": 5
+        },
+        {
+          "code": "CN",
+          "name": "China",
           "users": 2
         },
         {
-          "code": "ID",
-          "name": "Indonesia",
+          "code": "NZ",
+          "name": "New Zealand",
           "users": 2
         },
         {
-          "code": "MX",
-          "name": "Mexico",
-          "users": 2
+          "code": "BR",
+          "name": "Brazil",
+          "users": 1
         },
         {
-          "code": "FR",
-          "name": "France",
+          "code": "ES",
+          "name": "Spain",
+          "users": 1
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "users": 1
+        },
+        {
+          "code": "GE",
+          "name": "Georgia",
           "users": 1
         },
         {
@@ -6214,18 +6515,8 @@
           "users": 1
         },
         {
-          "code": "PK",
-          "name": "Pakistan",
-          "users": 1
-        },
-        {
-          "code": "RO",
-          "name": "Romania",
-          "users": 1
-        },
-        {
-          "code": "SG",
-          "name": "Singapore",
+          "code": "PT",
+          "name": "Portugal",
           "users": 1
         }
       ]
@@ -6328,10 +6619,10 @@
       ]
     },
     {
-      "id": "webapp-medsam2",
-      "name": "MedSAM2",
-      "url": "https://webapps.neurodesk.org/medsam2/",
-      "description": "MedSAM2 hosted Neurodesk webapp.",
+      "id": "webapp-tumour-report",
+      "name": "Brain Tumour Report",
+      "url": "https://webapps.neurodesk.org/tumour-report/",
+      "description": "Brain Tumour Report hosted Neurodesk webapp.",
       "filters": {
         "andGroup": {
           "expressions": [
@@ -6353,7 +6644,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "EXACT",
-                        "value": "/medsam2",
+                        "value": "/tumour-report",
                         "caseSensitive": false
                       }
                     }
@@ -6363,89 +6654,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "BEGINS_WITH",
-                        "value": "/medsam2/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-11-27",
-      "totalUsers": 10,
-      "periodUsers": 10,
-      "periodSessions": 11,
-      "periodPageViews": 14,
-      "months": [
-        {
-          "month": "2026-12",
-          "newUsers": 5,
-          "cumulativeUsers": 5
-        }
-      ],
-      "countries": [
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 4
-        },
-        {
-          "code": "FR",
-          "name": "France",
-          "users": 3
-        },
-        {
-          "code": "GB",
-          "name": "United Kingdom",
-          "users": 2
-        },
-        {
-          "code": "IN",
-          "name": "India",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-vesselcharter",
-      "name": "VesselCharter",
-      "url": "https://webapps.neurodesk.org/vesselcharter/",
-      "description": "VesselCharter hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/vesselcharter",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/vesselcharter/",
+                        "value": "/tumour-report/",
                         "caseSensitive": false
                       }
                     }
@@ -6457,20 +6666,264 @@
         }
       },
       "trackingStartDate": "2026-11-26",
-      "totalUsers": 11,
-      "periodUsers": 11,
+      "totalUsers": 10,
+      "periodUsers": 10,
+      "periodSessions": 13,
+      "periodPageViews": 15,
+      "months": [
+        {
+          "month": "2026-12",
+          "newUsers": 1,
+          "cumulativeUsers": 1
+        }
+      ],
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 3
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "users": 2
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "users": 2
+        },
+        {
+          "code": "AR",
+          "name": "Argentina",
+          "users": 1
+        },
+        {
+          "code": "BR",
+          "name": "Brazil",
+          "users": 1
+        },
+        {
+          "code": "MY",
+          "name": "Malaysia",
+          "users": 1
+        }
+      ]
+    },
+    {
+      "id": "webapp-bison",
+      "name": "BISON tissue segmentation",
+      "url": "https://webapps.neurodesk.org/bison/",
+      "description": "BISON tissue segmentation hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/bison",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/bison/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-10-26",
+      "totalUsers": 24,
+      "periodUsers": 9,
       "periodSessions": 12,
+      "periodPageViews": 15,
+      "months": [
+        {
+          "month": "2026-10",
+          "newUsers": 1,
+          "cumulativeUsers": 1
+        },
+        {
+          "month": "2026-11",
+          "newUsers": 3,
+          "cumulativeUsers": 4
+        }
+      ],
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 5
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "users": 3
+        },
+        {
+          "code": "CO",
+          "name": "Colombia",
+          "users": 2
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "users": 2
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "users": 2
+        },
+        {
+          "code": "BR",
+          "name": "Brazil",
+          "users": 1
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "users": 1
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "users": 1
+        },
+        {
+          "code": "GR",
+          "name": "Greece",
+          "users": 1
+        },
+        {
+          "code": "HK",
+          "name": "Hong Kong",
+          "users": 1
+        },
+        {
+          "code": "IT",
+          "name": "Italy",
+          "users": 1
+        },
+        {
+          "code": "NZ",
+          "name": "New Zealand",
+          "users": 1
+        },
+        {
+          "code": "PT",
+          "name": "Portugal",
+          "users": 1
+        },
+        {
+          "code": "QA",
+          "name": "Qatar",
+          "users": 1
+        },
+        {
+          "code": "RS",
+          "name": "Serbia",
+          "users": 1
+        },
+        {
+          "code": "TR",
+          "name": "T\u00fcrkiye",
+          "users": 1
+        }
+      ]
+    },
+    {
+      "id": "webapp-deface",
+      "name": "Deface",
+      "url": "https://webapps.neurodesk.org/deface/",
+      "description": "Deface hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/deface",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/deface/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-10-03",
+      "totalUsers": 14,
+      "periodUsers": 9,
+      "periodSessions": 11,
       "periodPageViews": 12,
       "months": [
         {
+          "month": "2026-10",
+          "newUsers": 1,
+          "cumulativeUsers": 1
+        },
+        {
           "month": "2026-11",
-          "newUsers": 4,
+          "newUsers": 3,
           "cumulativeUsers": 4
         },
         {
           "month": "2026-12",
-          "newUsers": 1,
-          "cumulativeUsers": 5
+          "newUsers": 4,
+          "cumulativeUsers": 8
         }
       ],
       "countries": [
@@ -6482,16 +6935,26 @@
         {
           "code": "CA",
           "name": "Canada",
+          "users": 2
+        },
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 2
+        },
+        {
+          "code": "CN",
+          "name": "China",
           "users": 1
         },
         {
-          "code": "ES",
-          "name": "Spain",
+          "code": "FI",
+          "name": "Finland",
           "users": 1
         },
         {
-          "code": "ID",
-          "name": "Indonesia",
+          "code": "FR",
+          "name": "France",
           "users": 1
         },
         {
@@ -6505,115 +6968,13 @@
           "users": 1
         },
         {
-          "code": "US",
-          "name": "United States",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-dcm2niix",
-      "name": "dcm2niix",
-      "url": "https://webapps.neurodesk.org/dcm2niix/",
-      "description": "dcm2niix hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/dcm2niix",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/dcm2niix/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-10-22",
-      "totalUsers": 19,
-      "periodUsers": 10,
-      "periodSessions": 16,
-      "periodPageViews": 19,
-      "months": [
-        {
-          "month": "2026-11",
-          "newUsers": 3,
-          "cumulativeUsers": 3
-        }
-      ],
-      "countries": [
-        {
-          "code": "AU",
-          "name": "Australia",
-          "users": 5
-        },
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 5
-        },
-        {
-          "code": "CN",
-          "name": "China",
-          "users": 2
-        },
-        {
-          "code": "NZ",
-          "name": "New Zealand",
-          "users": 2
-        },
-        {
-          "code": "BR",
-          "name": "Brazil",
+          "code": "SE",
+          "name": "Sweden",
           "users": 1
         },
         {
-          "code": "GB",
-          "name": "United Kingdom",
-          "users": 1
-        },
-        {
-          "code": "GE",
-          "name": "Georgia",
-          "users": 1
-        },
-        {
-          "code": "IN",
-          "name": "India",
-          "users": 1
-        },
-        {
-          "code": "PT",
-          "name": "Portugal",
+          "code": "SG",
+          "name": "Singapore",
           "users": 1
         }
       ]
@@ -6667,9 +7028,9 @@
       },
       "trackingStartDate": "2026-09-18",
       "totalUsers": 32,
-      "periodUsers": 10,
-      "periodSessions": 14,
-      "periodPageViews": 13,
+      "periodUsers": 9,
+      "periodSessions": 13,
+      "periodPageViews": 12,
       "months": [
         {
           "month": "2026-10",
@@ -6766,93 +7127,6 @@
       ]
     },
     {
-      "id": "webapp-tumour-report",
-      "name": "Brain Tumour Report",
-      "url": "https://webapps.neurodesk.org/tumour-report/",
-      "description": "Brain Tumour Report hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/tumour-report",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/tumour-report/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-11-26",
-      "totalUsers": 9,
-      "periodUsers": 9,
-      "periodSessions": 12,
-      "periodPageViews": 12,
-      "months": [
-        {
-          "month": "2026-12",
-          "newUsers": 1,
-          "cumulativeUsers": 1
-        }
-      ],
-      "countries": [
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 3
-        },
-        {
-          "code": "DE",
-          "name": "Germany",
-          "users": 2
-        },
-        {
-          "code": "FR",
-          "name": "France",
-          "users": 2
-        },
-        {
-          "code": "BR",
-          "name": "Brazil",
-          "users": 1
-        },
-        {
-          "code": "MY",
-          "name": "Malaysia",
-          "users": 1
-        }
-      ]
-    },
-    {
       "id": "webapp-study-deidentify",
       "name": "Study De-identify",
       "url": "https://webapps.neurodesk.org/study-deidentify/",
@@ -6925,153 +7199,6 @@
         {
           "code": "SG",
           "name": "Singapore",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-bison",
-      "name": "BISON tissue segmentation",
-      "url": "https://webapps.neurodesk.org/bison/",
-      "description": "BISON tissue segmentation hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/bison",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/bison/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-10-26",
-      "totalUsers": 24,
-      "periodUsers": 8,
-      "periodSessions": 10,
-      "periodPageViews": 14,
-      "months": [
-        {
-          "month": "2026-10",
-          "newUsers": 1,
-          "cumulativeUsers": 1
-        },
-        {
-          "month": "2026-11",
-          "newUsers": 3,
-          "cumulativeUsers": 4
-        }
-      ],
-      "countries": [
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 5
-        },
-        {
-          "code": "CA",
-          "name": "Canada",
-          "users": 3
-        },
-        {
-          "code": "CO",
-          "name": "Colombia",
-          "users": 2
-        },
-        {
-          "code": "DE",
-          "name": "Germany",
-          "users": 2
-        },
-        {
-          "code": "GB",
-          "name": "United Kingdom",
-          "users": 2
-        },
-        {
-          "code": "BR",
-          "name": "Brazil",
-          "users": 1
-        },
-        {
-          "code": "CN",
-          "name": "China",
-          "users": 1
-        },
-        {
-          "code": "FR",
-          "name": "France",
-          "users": 1
-        },
-        {
-          "code": "GR",
-          "name": "Greece",
-          "users": 1
-        },
-        {
-          "code": "HK",
-          "name": "Hong Kong",
-          "users": 1
-        },
-        {
-          "code": "IT",
-          "name": "Italy",
-          "users": 1
-        },
-        {
-          "code": "NZ",
-          "name": "New Zealand",
-          "users": 1
-        },
-        {
-          "code": "PT",
-          "name": "Portugal",
-          "users": 1
-        },
-        {
-          "code": "QA",
-          "name": "Qatar",
-          "users": 1
-        },
-        {
-          "code": "RS",
-          "name": "Serbia",
-          "users": 1
-        },
-        {
-          "code": "TR",
-          "name": "T\u00fcrkiye",
           "users": 1
         }
       ]
@@ -7503,123 +7630,6 @@
       ]
     },
     {
-      "id": "webapp-deface",
-      "name": "Deface",
-      "url": "https://webapps.neurodesk.org/deface/",
-      "description": "Deface hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/deface",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/deface/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-10-03",
-      "totalUsers": 13,
-      "periodUsers": 8,
-      "periodSessions": 10,
-      "periodPageViews": 11,
-      "months": [
-        {
-          "month": "2026-10",
-          "newUsers": 1,
-          "cumulativeUsers": 1
-        },
-        {
-          "month": "2026-11",
-          "newUsers": 3,
-          "cumulativeUsers": 4
-        },
-        {
-          "month": "2026-12",
-          "newUsers": 3,
-          "cumulativeUsers": 7
-        }
-      ],
-      "countries": [
-        {
-          "code": "AU",
-          "name": "Australia",
-          "users": 5
-        },
-        {
-          "code": "CA",
-          "name": "Canada",
-          "users": 2
-        },
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 2
-        },
-        {
-          "code": "FI",
-          "name": "Finland",
-          "users": 1
-        },
-        {
-          "code": "FR",
-          "name": "France",
-          "users": 1
-        },
-        {
-          "code": "IT",
-          "name": "Italy",
-          "users": 1
-        },
-        {
-          "code": "QA",
-          "name": "Qatar",
-          "users": 1
-        },
-        {
-          "code": "SE",
-          "name": "Sweden",
-          "users": 1
-        },
-        {
-          "code": "SG",
-          "name": "Singapore",
-          "users": 1
-        }
-      ]
-    },
-    {
       "id": "webapp-synthsr",
       "name": "SynthSR",
       "url": "https://webapps.neurodesk.org/synthsr/",
@@ -7796,8 +7806,8 @@
       "trackingStartDate": "2026-09-15",
       "totalUsers": 17,
       "periodUsers": 6,
-      "periodSessions": 14,
-      "periodPageViews": 13,
+      "periodSessions": 12,
+      "periodPageViews": 12,
       "months": [
         {
           "month": "2026-09",
@@ -7966,143 +7976,6 @@
         {
           "code": "TR",
           "name": "T\u00fcrkiye",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-ants",
-      "name": "ANTs",
-      "url": "https://webapps.neurodesk.org/ants/",
-      "description": "ANTs hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/ants",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/ants/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-09-16",
-      "totalUsers": 25,
-      "periodUsers": 6,
-      "periodSessions": 7,
-      "periodPageViews": 6,
-      "months": [
-        {
-          "month": "2026-10",
-          "newUsers": 1,
-          "cumulativeUsers": 1
-        },
-        {
-          "month": "2026-12",
-          "newUsers": 3,
-          "cumulativeUsers": 4
-        }
-      ],
-      "countries": [
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 6
-        },
-        {
-          "code": "FR",
-          "name": "France",
-          "users": 5
-        },
-        {
-          "code": "CA",
-          "name": "Canada",
-          "users": 2
-        },
-        {
-          "code": "CH",
-          "name": "Switzerland",
-          "users": 2
-        },
-        {
-          "code": "ES",
-          "name": "Spain",
-          "users": 2
-        },
-        {
-          "code": "IN",
-          "name": "India",
-          "users": 2
-        },
-        {
-          "code": "AR",
-          "name": "Argentina",
-          "users": 1
-        },
-        {
-          "code": "CN",
-          "name": "China",
-          "users": 1
-        },
-        {
-          "code": "DE",
-          "name": "Germany",
-          "users": 1
-        },
-        {
-          "code": "GB",
-          "name": "United Kingdom",
-          "users": 1
-        },
-        {
-          "code": "GR",
-          "name": "Greece",
-          "users": 1
-        },
-        {
-          "code": "PK",
-          "name": "Pakistan",
-          "users": 1
-        },
-        {
-          "code": "QA",
-          "name": "Qatar",
-          "users": 1
-        },
-        {
-          "code": "SG",
-          "name": "Singapore",
           "users": 1
         }
       ]
@@ -8379,6 +8252,143 @@
       ]
     },
     {
+      "id": "webapp-ants",
+      "name": "ANTs",
+      "url": "https://webapps.neurodesk.org/ants/",
+      "description": "ANTs hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/ants",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/ants/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-09-16",
+      "totalUsers": 25,
+      "periodUsers": 5,
+      "periodSessions": 5,
+      "periodPageViews": 5,
+      "months": [
+        {
+          "month": "2026-10",
+          "newUsers": 1,
+          "cumulativeUsers": 1
+        },
+        {
+          "month": "2026-12",
+          "newUsers": 3,
+          "cumulativeUsers": 4
+        }
+      ],
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 6
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "users": 5
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "users": 2
+        },
+        {
+          "code": "CH",
+          "name": "Switzerland",
+          "users": 2
+        },
+        {
+          "code": "ES",
+          "name": "Spain",
+          "users": 2
+        },
+        {
+          "code": "IN",
+          "name": "India",
+          "users": 2
+        },
+        {
+          "code": "AR",
+          "name": "Argentina",
+          "users": 1
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "users": 1
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "users": 1
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "users": 1
+        },
+        {
+          "code": "GR",
+          "name": "Greece",
+          "users": 1
+        },
+        {
+          "code": "PK",
+          "name": "Pakistan",
+          "users": 1
+        },
+        {
+          "code": "QA",
+          "name": "Qatar",
+          "users": 1
+        },
+        {
+          "code": "SG",
+          "name": "Singapore",
+          "users": 1
+        }
+      ]
+    },
+    {
       "id": "webapp-openads",
       "name": "OpenADS",
       "url": "https://webapps.neurodesk.org/openads/",
@@ -8557,6 +8567,179 @@
       ]
     },
     {
+      "id": "webapp-aria-report",
+      "name": "ARIA Report",
+      "url": "https://webapps.neurodesk.org/aria-report/",
+      "description": "ARIA Report hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/aria-report",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/aria-report/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-12-09",
+      "totalUsers": 4,
+      "periodUsers": 4,
+      "periodSessions": 6,
+      "periodPageViews": 5,
+      "months": [
+        {
+          "month": "2026-12",
+          "newUsers": 1,
+          "cumulativeUsers": 1
+        }
+      ],
+      "countries": [
+        {
+          "code": "BR",
+          "name": "Brazil",
+          "users": 1
+        },
+        {
+          "code": "GR",
+          "name": "Greece",
+          "users": 1
+        },
+        {
+          "code": "QA",
+          "name": "Qatar",
+          "users": 1
+        },
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 1
+        }
+      ]
+    },
+    {
+      "id": "webapp-gliomoda",
+      "name": "GlioMODA",
+      "url": "https://webapps.neurodesk.org/gliomoda/",
+      "description": "GlioMODA hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/gliomoda",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/gliomoda/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-11-09",
+      "totalUsers": 7,
+      "periodUsers": 4,
+      "periodSessions": 4,
+      "periodPageViews": 5,
+      "months": [],
+      "countries": [
+        {
+          "code": "AR",
+          "name": "Argentina",
+          "users": 1
+        },
+        {
+          "code": "BR",
+          "name": "Brazil",
+          "users": 1
+        },
+        {
+          "code": "DE",
+          "name": "Germany",
+          "users": 1
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "users": 1
+        },
+        {
+          "code": "GR",
+          "name": "Greece",
+          "users": 1
+        },
+        {
+          "code": "IT",
+          "name": "Italy",
+          "users": 1
+        },
+        {
+          "code": "PK",
+          "name": "Pakistan",
+          "users": 1
+        }
+      ]
+    },
+    {
       "id": "webapp-nesvor",
       "name": "NeSVoR",
       "url": "https://webapps.neurodesk.org/nesvor/",
@@ -8659,6 +8842,88 @@
         {
           "code": "SG",
           "name": "Singapore",
+          "users": 1
+        }
+      ]
+    },
+    {
+      "id": "webapp-aurora",
+      "name": "AURORA",
+      "url": "https://webapps.neurodesk.org/aurora/",
+      "description": "AURORA hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/aurora",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/aurora/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-12-09",
+      "totalUsers": 4,
+      "periodUsers": 4,
+      "periodSessions": 4,
+      "periodPageViews": 4,
+      "months": [
+        {
+          "month": "2026-12",
+          "newUsers": 2,
+          "cumulativeUsers": 2
+        }
+      ],
+      "countries": [
+        {
+          "code": "AR",
+          "name": "Argentina",
+          "users": 1
+        },
+        {
+          "code": "CN",
+          "name": "China",
+          "users": 1
+        },
+        {
+          "code": "CY",
+          "name": "Cyprus",
+          "users": 1
+        },
+        {
+          "code": "US",
+          "name": "United States",
           "users": 1
         }
       ]
@@ -9057,10 +9322,10 @@
       ]
     },
     {
-      "id": "webapp-aria-report",
-      "name": "ARIA Report",
-      "url": "https://webapps.neurodesk.org/aria-report/",
-      "description": "ARIA Report hosted Neurodesk webapp.",
+      "id": "webapp-sdc",
+      "name": "SDC",
+      "url": "https://webapps.neurodesk.org/sdc/",
+      "description": "SDC hosted Neurodesk webapp.",
       "filters": {
         "andGroup": {
           "expressions": [
@@ -9082,7 +9347,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "EXACT",
-                        "value": "/aria-report",
+                        "value": "/sdc",
                         "caseSensitive": false
                       }
                     }
@@ -9092,7 +9357,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "BEGINS_WITH",
-                        "value": "/aria-report/",
+                        "value": "/sdc/",
                         "caseSensitive": false
                       }
                     }
@@ -9103,11 +9368,11 @@
           ]
         }
       },
-      "trackingStartDate": "2026-12-09",
-      "totalUsers": 4,
-      "periodUsers": 4,
-      "periodSessions": 6,
-      "periodPageViews": 5,
+      "trackingStartDate": "2026-10-21",
+      "totalUsers": 6,
+      "periodUsers": 3,
+      "periodSessions": 11,
+      "periodPageViews": 10,
       "months": [
         {
           "month": "2026-12",
@@ -9117,23 +9382,18 @@
       ],
       "countries": [
         {
-          "code": "BR",
-          "name": "Brazil",
-          "users": 1
-        },
-        {
-          "code": "GR",
-          "name": "Greece",
-          "users": 1
-        },
-        {
-          "code": "QA",
-          "name": "Qatar",
-          "users": 1
+          "code": "CA",
+          "name": "Canada",
+          "users": 3
         },
         {
           "code": "US",
           "name": "United States",
+          "users": 2
+        },
+        {
+          "code": "PK",
+          "name": "Pakistan",
           "users": 1
         }
       ]
@@ -9206,92 +9466,6 @@
         {
           "code": "US",
           "name": "United States",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-gliomoda",
-      "name": "GlioMODA",
-      "url": "https://webapps.neurodesk.org/gliomoda/",
-      "description": "GlioMODA hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/gliomoda",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/gliomoda/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-11-09",
-      "totalUsers": 6,
-      "periodUsers": 3,
-      "periodSessions": 3,
-      "periodPageViews": 4,
-      "months": [],
-      "countries": [
-        {
-          "code": "BR",
-          "name": "Brazil",
-          "users": 1
-        },
-        {
-          "code": "DE",
-          "name": "Germany",
-          "users": 1
-        },
-        {
-          "code": "GB",
-          "name": "United Kingdom",
-          "users": 1
-        },
-        {
-          "code": "GR",
-          "name": "Greece",
-          "users": 1
-        },
-        {
-          "code": "IT",
-          "name": "Italy",
-          "users": 1
-        },
-        {
-          "code": "PK",
-          "name": "Pakistan",
           "users": 1
         }
       ]
@@ -9384,10 +9558,10 @@
       ]
     },
     {
-      "id": "webapp-aurora",
-      "name": "AURORA",
-      "url": "https://webapps.neurodesk.org/aurora/",
-      "description": "AURORA hosted Neurodesk webapp.",
+      "id": "webapp-blastct",
+      "name": "BLAST-CT",
+      "url": "https://webapps.neurodesk.org/blastct/",
+      "description": "BLAST-CT hosted Neurodesk webapp.",
       "filters": {
         "andGroup": {
           "expressions": [
@@ -9409,7 +9583,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "EXACT",
-                        "value": "/aurora",
+                        "value": "/blastct",
                         "caseSensitive": false
                       }
                     }
@@ -9419,7 +9593,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "BEGINS_WITH",
-                        "value": "/aurora/",
+                        "value": "/blastct/",
                         "caseSensitive": false
                       }
                     }
@@ -9430,7 +9604,7 @@
           ]
         }
       },
-      "trackingStartDate": "2026-12-09",
+      "trackingStartDate": "2026-11-27",
       "totalUsers": 3,
       "periodUsers": 3,
       "periodSessions": 3,
@@ -9449,13 +9623,13 @@
           "users": 1
         },
         {
-          "code": "CY",
-          "name": "Cyprus",
+          "code": "FR",
+          "name": "France",
           "users": 1
         },
         {
-          "code": "US",
-          "name": "United States",
+          "code": "SG",
+          "name": "Singapore",
           "users": 1
         }
       ]
@@ -10084,10 +10258,10 @@
       ]
     },
     {
-      "id": "webapp-sdc",
-      "name": "SDC",
-      "url": "https://webapps.neurodesk.org/sdc/",
-      "description": "SDC hosted Neurodesk webapp.",
+      "id": "webapp-tractstudio",
+      "name": "TractStudio",
+      "url": "https://webapps.neurodesk.org/tractstudio/",
+      "description": "TractStudio hosted Neurodesk webapp.",
       "filters": {
         "andGroup": {
           "expressions": [
@@ -10109,7 +10283,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "EXACT",
-                        "value": "/sdc",
+                        "value": "/tractstudio",
                         "caseSensitive": false
                       }
                     }
@@ -10119,7 +10293,7 @@
                       "fieldName": "pagePath",
                       "stringFilter": {
                         "matchType": "BEGINS_WITH",
-                        "value": "/sdc/",
+                        "value": "/tractstudio/",
                         "caseSensitive": false
                       }
                     }
@@ -10130,139 +10304,21 @@
           ]
         }
       },
-      "trackingStartDate": "2026-10-21",
-      "totalUsers": 5,
+      "trackingStartDate": "2026-12-17",
+      "totalUsers": 2,
       "periodUsers": 2,
-      "periodSessions": 9,
-      "periodPageViews": 8,
-      "months": [
-        {
-          "month": "2026-12",
-          "newUsers": 1,
-          "cumulativeUsers": 1
-        }
-      ],
+      "periodSessions": 2,
+      "periodPageViews": 4,
+      "months": [],
       "countries": [
         {
           "code": "CA",
           "name": "Canada",
-          "users": 2
-        },
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 2
-        },
-        {
-          "code": "PK",
-          "name": "Pakistan",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-greedy",
-      "name": "Greedy",
-      "url": "https://webapps.neurodesk.org/greedy/",
-      "description": "Greedy hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/greedy",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/greedy/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-09-16",
-      "totalUsers": 9,
-      "periodUsers": 2,
-      "periodSessions": 6,
-      "periodPageViews": 7,
-      "months": [
-        {
-          "month": "2026-10",
-          "newUsers": 2,
-          "cumulativeUsers": 2
-        },
-        {
-          "month": "2026-11",
-          "newUsers": 2,
-          "cumulativeUsers": 4
-        }
-      ],
-      "countries": [
-        {
-          "code": "US",
-          "name": "United States",
-          "users": 3
-        },
-        {
-          "code": "CA",
-          "name": "Canada",
-          "users": 2
-        },
-        {
-          "code": "CH",
-          "name": "Switzerland",
           "users": 1
         },
         {
-          "code": "DK",
-          "name": "Denmark",
-          "users": 1
-        },
-        {
-          "code": "FR",
-          "name": "France",
-          "users": 1
-        },
-        {
-          "code": "GB",
-          "name": "United Kingdom",
-          "users": 1
-        },
-        {
-          "code": "NZ",
-          "name": "New Zealand",
-          "users": 1
-        },
-        {
-          "code": "SG",
-          "name": "Singapore",
+          "code": "CN",
+          "name": "China",
           "users": 1
         }
       ]
@@ -10335,78 +10391,6 @@
         {
           "code": "US",
           "name": "United States",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-blastct",
-      "name": "BLAST-CT",
-      "url": "https://webapps.neurodesk.org/blastct/",
-      "description": "BLAST-CT hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/blastct",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/blastct/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-11-27",
-      "totalUsers": 2,
-      "periodUsers": 2,
-      "periodSessions": 2,
-      "periodPageViews": 2,
-      "months": [
-        {
-          "month": "2026-12",
-          "newUsers": 1,
-          "cumulativeUsers": 1
-        }
-      ],
-      "countries": [
-        {
-          "code": "CN",
-          "name": "China",
-          "users": 1
-        },
-        {
-          "code": "FR",
-          "name": "France",
           "users": 1
         }
       ]
@@ -10924,6 +10908,113 @@
       ]
     },
     {
+      "id": "webapp-greedy",
+      "name": "Greedy",
+      "url": "https://webapps.neurodesk.org/greedy/",
+      "description": "Greedy hosted Neurodesk webapp.",
+      "filters": {
+        "andGroup": {
+          "expressions": [
+            {
+              "filter": {
+                "fieldName": "hostName",
+                "stringFilter": {
+                  "matchType": "EXACT",
+                  "value": "webapps.neurodesk.org",
+                  "caseSensitive": false
+                }
+              }
+            },
+            {
+              "orGroup": {
+                "expressions": [
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "EXACT",
+                        "value": "/greedy",
+                        "caseSensitive": false
+                      }
+                    }
+                  },
+                  {
+                    "filter": {
+                      "fieldName": "pagePath",
+                      "stringFilter": {
+                        "matchType": "BEGINS_WITH",
+                        "value": "/greedy/",
+                        "caseSensitive": false
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      "trackingStartDate": "2026-09-16",
+      "totalUsers": 9,
+      "periodUsers": 1,
+      "periodSessions": 5,
+      "periodPageViews": 5,
+      "months": [
+        {
+          "month": "2026-10",
+          "newUsers": 2,
+          "cumulativeUsers": 2
+        },
+        {
+          "month": "2026-11",
+          "newUsers": 2,
+          "cumulativeUsers": 4
+        }
+      ],
+      "countries": [
+        {
+          "code": "US",
+          "name": "United States",
+          "users": 3
+        },
+        {
+          "code": "CA",
+          "name": "Canada",
+          "users": 2
+        },
+        {
+          "code": "CH",
+          "name": "Switzerland",
+          "users": 1
+        },
+        {
+          "code": "DK",
+          "name": "Denmark",
+          "users": 1
+        },
+        {
+          "code": "FR",
+          "name": "France",
+          "users": 1
+        },
+        {
+          "code": "GB",
+          "name": "United Kingdom",
+          "users": 1
+        },
+        {
+          "code": "NZ",
+          "name": "New Zealand",
+          "users": 1
+        },
+        {
+          "code": "SG",
+          "name": "Singapore",
+          "users": 1
+        }
+      ]
+    },
+    {
       "id": "webapp-roi-statistics",
       "name": "ROI Statistics",
       "url": "https://webapps.neurodesk.org/roi-statistics/",
@@ -10980,72 +11071,6 @@
         {
           "code": "DE",
           "name": "Germany",
-          "users": 1
-        }
-      ]
-    },
-    {
-      "id": "webapp-tractstudio",
-      "name": "TractStudio",
-      "url": "https://webapps.neurodesk.org/tractstudio/",
-      "description": "TractStudio hosted Neurodesk webapp.",
-      "filters": {
-        "andGroup": {
-          "expressions": [
-            {
-              "filter": {
-                "fieldName": "hostName",
-                "stringFilter": {
-                  "matchType": "EXACT",
-                  "value": "webapps.neurodesk.org",
-                  "caseSensitive": false
-                }
-              }
-            },
-            {
-              "orGroup": {
-                "expressions": [
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "EXACT",
-                        "value": "/tractstudio",
-                        "caseSensitive": false
-                      }
-                    }
-                  },
-                  {
-                    "filter": {
-                      "fieldName": "pagePath",
-                      "stringFilter": {
-                        "matchType": "BEGINS_WITH",
-                        "value": "/tractstudio/",
-                        "caseSensitive": false
-                      }
-                    }
-                  }
-                ]
-              }
-            }
-          ]
-        }
-      },
-      "trackingStartDate": "2026-12-17",
-      "totalUsers": 2,
-      "periodUsers": 2,
-      "periodSessions": 2,
-      "periodPageViews": 4,
-      "months": [],
-      "countries": [
-        {
-          "code": "CA",
-          "name": "Canada",
-          "users": 1
-        },
-        {
-          "code": "CN",
-          "name": "China",
           "users": 1
         }
       ]
