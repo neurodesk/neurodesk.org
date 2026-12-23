@@ -21,6 +21,14 @@
    "host": "neurodesktop-lite",
    "staticFile": "static/8d88f5ee90fddab4.json"
   },
+  "examples/workflows/nipype-full/": {
+   "host": "neurodesktop-lite",
+   "staticFile": "static/5aac923bd31d61cc.json"
+  },
+  "examples/workflows/nipype-short/": {
+   "host": "neurodesktop-lite",
+   "staticFile": "static/c6da5826e1a2ed56.json"
+  },
   "tutorials/about-neurodesk/myst-neurodesk/": {
    "host": "neurodesktop-lite"
   },
